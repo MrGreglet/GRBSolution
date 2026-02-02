@@ -508,16 +508,35 @@ img{ max-width: 100%; display: block; }
   align-items: start;
 }
 
-.eyebrow{
-  margin: 0 0 10px;
-  display: inline-flex;
-  padding: 8px 12px;
+.eyebrow {
+  margin: 0 auto 16px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 28px;
   border-radius: 999px;
-  background: rgba(255,255,255,0.80);
-  border: 1px solid rgba(0,0,0,0.06);
-  color: rgba(10,12,18,0.72);
-  font-weight: 700;
-  font-size: 0.92rem;
+  background: rgba(255,255,255,0.92);
+  border: 1.5px solid rgba(0,0,0,0.08);
+  color: rgba(10,12,18,0.82);
+  font-weight: 800;
+  font-size: 1.08rem;
+  box-shadow: 0 2px 12px rgba(31,122,255,0.08);
+  max-width: 90vw;
+  min-width: 220px;
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 600px) {
+  .eyebrow {
+    font-size: 1rem;
+    padding: 10px 10px;
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
 }
 
 .hero h1{
