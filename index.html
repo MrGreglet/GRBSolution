@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="GRB Solutions builds high-converting landing pages for small businesses." />
+  <title>GRB Solutions — High-converting landing pages</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/base.css" />
+</head>
+
+<body>
+  <!-- Sticky adaptive header -->
+  <header class="nav" id="siteNav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="GRB Solutions home">
+        <img
+          src="assets/images/main/grbsicon.png"
+          alt="GRB Solutions logo icon"
+          class="brand__icon"
+          decoding="async"
+          loading="eager"
+        />
+        <span class="brand__solutions-text">Solutions</span>
+        <span class="brand__wordWrap" aria-hidden="true">
+          <img
+            src="assets/images/main/grbsblack_lockup_transparent.png"
+            alt="GRB Solutions logotype"
+            class="brand__wordImg"
+            decoding="async"
+            loading="eager"
+          />
+        </span>
+        <span class="sr-only">GRB Solutions</span>
+      </a>
+
+      <!-- CLEAN: links are just links -->
+
+      <!-- Removed mobile menu button -->
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__bubble bubble-effect flip-anim" href="#work">Work</a>
+        <a class="nav__bubble bubble-effect flip-anim" href="#process">Process</a>
+      </nav>
+      <nav class="nav__links nav__links--mobile" id="mobileNav" aria-label="Mobile" hidden>
+        <!-- Portfolio bubbles for mobile (optional, can add here if needed) -->
+      </nav>
+
+      <!-- Portfolio bubbles in header -->
+      <div class="nav__bubbles">
+        <a class="nav__bubble bubble-effect flip-anim" href="coffee.html">☕ Coffee</a>
+        <a class="nav__bubble bubble-effect flip-anim" href="fitness.html">🏋️ Fitness</a>
+        <a class="nav__bubble bubble-effect flip-anim" href="studio.html">🎵 Studio</a>
+      </div>
+      <!-- CLEAN: actions are just actions -->
+        <div class="nav__actions">
+          <a class="btn btn--primary nav__cta bubble-effect flip-anim" href="#contact">Book a free call</a>
+        </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Landing pages • Small business websites • Booking & forms</p>
+
+          <h1>
+            High-converting landing pages for
+            <span class="gradient-text">small businesses</span>.
+          </h1>
+
+          <p class="lead">
+            I design and build fast, modern one-page websites that make it easy for customers to take action —
+            book, enquire, buy, or call.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary bubble-effect flip-anim" href="#work">View examples</a>
+            <a class="btn btn--primary bubble-effect flip-anim" href="#contact">Get a quote</a>
+          </div>
+
+          <div class="proof">
+            <div class="proof__item"><span class="proof__icon">⚡</span><span>Fast, lightweight builds</span></div>
+            <div class="proof__item"><span class="proof__icon">📱</span><span>Mobile-first design</span></div>
+            <div class="proof__item"><span class="proof__icon">🧭</span><span>Clear calls-to-action</span></div>
+            <div class="proof__item"><span class="proof__icon">🔒</span><span>Secure static hosting</span></div>
+          </div>
+        </div>
+
+        <div class="hero__card" aria-label="What you get">
+          <div class="card">
+            <h2 class="card__title">What you get</h2>
+            <ul class="checklist">
+              <li>Custom landing page designed to convert</li>
+              <li>Contact form + booking link setup</li>
+              <li>Mobile + desktop responsive layout</li>
+              <li>Basic SEO + performance optimisation</li>
+              <li>Deployed to GitHub Pages (or your host)</li>
+            </ul>
+
+            <div class="card__cta">
+              <a class="btn btn--primary btn--block bubble-effect flip-anim" href="#contact">Get a quote</a>
+              <p class="muted small">Quick questions first. If it fits, we jump on a short call.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__divider" aria-hidden="true"></div>
+    </section>
+
+    <!-- Services -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Simple, professional websites that get results</h2>
+          <p class="muted">No bloated builders. No confusing tech talk. Just clean design and clear outcomes.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="tile">
+            <h3>Landing pages</h3>
+            <p class="muted">One-page sites focused on a single goal: leads, bookings, or sales.</p>
+            <div class="tile__meta">Ideal for: local services, launches, offers</div>
+          </div>
+
+          <div class="tile">
+            <h3>Small business websites</h3>
+            <p class="muted">A clean web presence that helps customers take the next step.</p>
+            <div class="tile__meta">Ideal for: trades, clinics, studios, shops</div>
+          </div>
+
+          <div class="tile">
+            <h3>Booking & forms</h3>
+            <p class="muted">Contact forms, email capture, and booking links (Calendly/MS Bookings etc.).</p>
+            <div class="tile__meta">Ideal for: appointments, enquiries, quotes</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section section--soft" id="work">
+      <div class="container">
+        <div class="section__head">
+          <h2>Examples</h2>
+          <p class="muted">Three different styles — all built to be clear, fast, and conversion-focused.</p>
+        </div>
+
+        <div class="grid3">
+          <a class="work-card" href="coffee.html" aria-label="View Coffee Shop demo">
+            <div class="work-card__top">
+              <div class="badge">Demo</div>
+              <h3>Coffee Shop</h3>
+              <p class="muted">Menu highlights • Location • Table booking</p>
+            </div>
+            <div class="work-card__bottom"><span>View demo</span><span class="arrow">→</span></div>
+          </a>
+
+          <a class="work-card" href="fitness.html" aria-label="View Fitness Coach demo">
+            <div class="work-card__top">
+              <div class="badge">Demo</div>
+              <h3>Fitness Coach</h3>
+              <p class="muted">Lead capture • Testimonials • CTA flow</p>
+            </div>
+            <div class="work-card__bottom"><span>View demo</span><span class="arrow">→</span></div>
+          </a>
+
+          <a class="work-card" href="studio.html" aria-label="View Music Studio demo">
+            <div class="work-card__top">
+              <div class="badge">Demo</div>
+              <h3>Music Studio</h3>
+              <p class="muted">Packages • Gear • Booking enquiry</p>
+            </div>
+            <div class="work-card__bottom"><span>View demo</span><span class="arrow">→</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head">
+          <h2>How it works</h2>
+          <p class="muted">Simple process. Fast turnaround. Clear communication.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step__num">1</div>
+            <h3>Quick questions</h3>
+            <p class="muted">You tell me what you do, what you need, and your timeline.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">2</div>
+            <h3>Design + build</h3>
+            <p class="muted">I design a clean layout, then build it fast with performance in mind.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">3</div>
+            <h3>Launch</h3>
+            <p class="muted">We connect your domain, set up forms/bookings, and you’re ready to take enquiries.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact (dark section) -->
+    <section class="section section--dark" id="contact" data-header-theme="dark">
+      <div class="container contact contact--stacked">
+        <div class="contact__intro">
+          <h2>Get a quote</h2>
+          <p class="muted muted--on-dark">
+            Answer a few quick questions and I’ll come back with a clear suggestion and price.
+            If it’s a fit, we’ll book a short call.
+          </p>
+
+          <div class="contact__chips">
+            <span class="chip">Fast turnaround</span>
+            <span class="chip">Mobile-first</span>
+            <span class="chip">Clean & modern</span>
+            <span class="chip">Bookings & forms</span>
+          </div>
+        </div>
+
+        <div class="contact__formWrap">
+          <div class="card card--dark contact__formCard">
+            <div class="contact__formHead">
+              <div>
+                <h3>Quick questions</h3>
+                <p class="muted muted--on-dark">This takes 60 seconds.</p>
+              </div>
+            </div>
+
+            <form class="form form--wide" id="quoteForm">
+              <div class="form__row form__row--3">
+                <label><span>Name</span><input name="name" autocomplete="name" required /></label>
+                <label><span>Email</span><input type="email" name="email" autocomplete="email" required /></label>
+                <label><span>Business type</span><input name="business" placeholder="e.g. electrician, PT, café…" required /></label>
+              </div>
+
+              <div class="form__row form__row--2">
+                <label>
+                  <span>What do you want the page to achieve?</span>
+                  <select name="goal" required>
+                    <option value="" disabled selected>Select one…</option>
+                    <option>Get more enquiries</option>
+                    <option>Take bookings</option>
+                    <option>Sell a service/package</option>
+                    <option>Launch a new offer</option>
+                    <option>Other</option>
+                  </select>
+                </label>
+
+                <label>
+                  <span>Timeline</span>
+                  <select name="timeline" required>
+                    <option value="" disabled selected>Select one…</option>
+                    <option>ASAP (this week)</option>
+                    <option>1–2 weeks</option>
+                    <option>2–4 weeks</option>
+                    <option>Not sure yet</option>
+                  </select>
+                </label>
+              </div>
+
+              <label>
+                <span>Anything else?</span>
+                <textarea name="notes" rows="4" placeholder="Links you like, content you have, any must-haves…"></textarea>
+              </label>
+
+              <div class="form__actions">
+                <button class="btn btn--primary bubble-effect flip-anim" type="submit">Send questions</button>
+                <a class="btn btn--ghost bubble-effect flip-anim" href="mailto:gregoryboot@outlook.com?subject=Book%20a%20call%20(GRB%20Solutions)">Book a free call</a>
+              </div>
+
+              <p class="muted muted--on-dark small contact__fine">No spam. Just a clear answer and next steps.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <span class="muted small">© <span id="year"></span> GRB Solutions</span>
+      </div>
+      <div class="footer__right">
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Get a quote</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Mobile menu button removed
+
+    const nav = document.getElementById("siteNav");
+    const setNavState = () => {
+      if (window.scrollY > 8) nav.classList.add("nav--scrolled");
+      else nav.classList.remove("nav--scrolled");
+    };
+    setNavState();
+    window.addEventListener("scroll", setNavState, { passive: true });
+
+    // Theme switch for dark section
+    const darkSection = document.querySelector('[data-header-theme="dark"]');
+    if (darkSection) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          const isInDark = entries.some(e => e.isIntersecting);
+          nav.classList.toggle("nav--on-dark", isInDark);
+        },
+        { threshold: 0.01, rootMargin: `-${88}px 0px -70% 0px` }
+      );
+      io.observe(darkSection);
+    }
+
+    // Bubble gradient follows cursor
+    function handleBubbleMove(e) {
+      const bubble = e.currentTarget;
+      const rect = bubble.getBoundingClientRect();
+      // Reverse the x calculation so the gradient follows the cursor
+      const x = (1 - ((e.clientX - rect.left) / rect.width)) * 100;
+      const y = ((e.clientY - rect.top) / rect.height) * 100;
+      bubble.style.setProperty('--bubble-gradient-x', `${x}%`);
+      bubble.style.setProperty('--bubble-gradient-y', `${y}%`);
+    }
+    function resetBubbleMove(e) {
+      const bubble = e.currentTarget;
+      bubble.style.setProperty('--bubble-gradient-x', '50%');
+      bubble.style.setProperty('--bubble-gradient-y', '50%');
+    }
+    document.querySelectorAll('.bubble-effect').forEach(bubble => {
+      bubble.addEventListener('mousemove', handleBubbleMove);
+      bubble.addEventListener('mouseleave', resetBubbleMove);
+      bubble.addEventListener('touchmove', function(e) {
+        if (e.touches && e.touches[0]) {
+          const touch = e.touches[0];
+          const rect = bubble.getBoundingClientRect();
+          // Reverse the x calculation for touch as well
+          const x = (1 - ((touch.clientX - rect.left) / rect.width)) * 100;
+          const y = ((touch.clientY - rect.top) / rect.height) * 100;
+          bubble.style.setProperty('--bubble-gradient-x', `${x}%`);
+          bubble.style.setProperty('--bubble-gradient-y', `${y}%`);
+        }
+      });
+      bubble.addEventListener('touchend', resetBubbleMove);
+    });
+
+    // Static-friendly form -> mailto
+    document.getElementById("quoteForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const data = new FormData(e.target);
+      const subject = `Landing page enquiry (GRB Solutions) — ${data.get("business") || ""}`;
+      const body =
+`Name: ${data.get("name") || ""}
+Email: ${data.get("email") || ""}
+Business type: ${data.get("business") || ""}
+Goal: ${data.get("goal") || ""}
+Timeline: ${data.get("timeline") || ""}
+
+Notes:
+${data.get("notes") || ""}
+`;
+      window.location.href =
+        `mailto:gregoryboot@outlook.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  </script>
+  <!-- TODO: Optimize images in assets/images/main/ for web performance -->
+</body>
+</html>
